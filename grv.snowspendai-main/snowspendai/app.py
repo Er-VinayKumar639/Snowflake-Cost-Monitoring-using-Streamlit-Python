@@ -1,9 +1,10 @@
 import logging
 import sys
 from pathlib import Path
-
 import streamlit as st
 
+sf_user = st.secrets["snowflake"]["user"]
+sf_password = st.secrets["snowflake"]["password"]
 if __package__ is None:  # pragma: no cover
     root_dir = Path(__file__).resolve().parent.parent
     if str(root_dir) not in sys.path:
